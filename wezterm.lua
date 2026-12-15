@@ -50,6 +50,8 @@ config.keys = {
       --mods = "CTRL",
       --action = wezterm.action({ ActivateTabRelative = 1 }),
       --},
+      -- Let tmux distinguish Shift+Enter from Enter.
+      { key = 'Enter',      mods = 'SHIFT',      action = act.SendString "\x1b[13;2u" },
       { key = 'Tab',        mods = 'CTRL',       action = act.SendString "\x1b[27;5;9~" },
       { key = 'Tab',        mods = 'SHIFT|CTRL', action = act.SendString "\x1b[27;6;9~" },
     }
